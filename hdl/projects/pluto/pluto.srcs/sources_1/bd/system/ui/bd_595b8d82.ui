@@ -1,0 +1,52 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.16629",
+   "Default View_TopLeft":"116,-9",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port port-id_aclk -pg 1 -lvl 0 -x -10 -y 200 -defaultsOSRD
+preplace port port-id_active -pg 1 -lvl 0 -x -10 -y 320 -defaultsOSRD
+preplace port port-id_out_resetn -pg 1 -lvl 0 -x -10 -y 340 -defaultsOSRD
+preplace port port-id_valid_in_0 -pg 1 -lvl 0 -x -10 -y 100 -defaultsOSRD
+preplace port port-id_enable_in_0 -pg 1 -lvl 0 -x -10 -y 60 -defaultsOSRD
+preplace port port-id_valid_out_0 -pg 1 -lvl 3 -x 830 -y 90 -defaultsOSRD
+preplace port port-id_enable_out_0 -pg 1 -lvl 3 -x 830 -y 110 -defaultsOSRD
+preplace port port-id_valid_in_1 -pg 1 -lvl 0 -x -10 -y 450 -defaultsOSRD
+preplace port port-id_enable_in_1 -pg 1 -lvl 0 -x -10 -y 260 -defaultsOSRD
+preplace port port-id_valid_out_1 -pg 1 -lvl 3 -x 830 -y 440 -defaultsOSRD
+preplace port port-id_enable_out_1 -pg 1 -lvl 3 -x 830 -y 460 -defaultsOSRD
+preplace portBus data_in_0 -pg 1 -lvl 0 -x -10 -y 80 -defaultsOSRD
+preplace portBus data_out_0 -pg 1 -lvl 3 -x 830 -y 130 -defaultsOSRD
+preplace portBus data_in_1 -pg 1 -lvl 0 -x -10 -y 430 -defaultsOSRD
+preplace portBus data_out_1 -pg 1 -lvl 3 -x 830 -y 480 -defaultsOSRD
+preplace inst cdc_sync_active -pg 1 -lvl 1 -x 250 -y 340 -defaultsOSRD
+preplace inst fir_decimation_0 -pg 1 -lvl 1 -x 250 -y 170 -defaultsOSRD
+preplace inst out_mux_0 -pg 1 -lvl 2 -x 650 -y 110 -defaultsOSRD
+preplace inst fir_decimation_1 -pg 1 -lvl 1 -x 250 -y 520 -defaultsOSRD
+preplace inst out_mux_1 -pg 1 -lvl 2 -x 650 -y 460 -defaultsOSRD
+preplace netloc aclk_1 1 0 1 10 200n
+preplace netloc active_1 1 0 1 NJ 320
+preplace netloc cdc_sync_active_out_bits 1 1 1 490 50n
+preplace netloc data_in_0_1 1 0 2 10 80 470
+preplace netloc data_in_1_1 1 0 2 20 430 470J
+preplace netloc enable_in_0_1 1 0 2 NJ 60 480
+preplace netloc enable_in_1_1 1 0 2 NJ 260 480
+preplace netloc fir_decimation_0_m_axis_data_tdata 1 1 1 N 170
+preplace netloc fir_decimation_0_m_axis_data_tvalid 1 1 1 470 130n
+preplace netloc fir_decimation_1_m_axis_data_tdata 1 1 1 N 520
+preplace netloc fir_decimation_1_m_axis_data_tvalid 1 1 1 490 480n
+preplace netloc out_mux_0_data_out 1 2 1 NJ 130
+preplace netloc out_mux_0_enable_out 1 2 1 NJ 110
+preplace netloc out_mux_0_valid_out 1 2 1 NJ 90
+preplace netloc out_mux_1_data_out 1 2 1 NJ 480
+preplace netloc out_mux_1_enable_out 1 2 1 NJ 460
+preplace netloc out_mux_1_valid_out 1 2 1 NJ 440
+preplace netloc out_resetn_1 1 0 1 NJ 340
+preplace netloc valid_in_0_1 1 0 2 30 70 N
+preplace netloc valid_in_1_1 1 0 2 30 420 NJ
+levelinfo -pg 1 -10 250 650 830
+pagesize -pg 1 -db -bbox -sgen -180 -10 1010 610
+"
+}
+

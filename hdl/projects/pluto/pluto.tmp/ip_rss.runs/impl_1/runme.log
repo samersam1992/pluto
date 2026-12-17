@@ -1,0 +1,407 @@
+
+*** Running vivado
+    with args -log axi_rssi.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source axi_rssi.tcl -notrace
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source axi_rssi.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1392.020 ; gain = 119.586
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'e:/plutocode/workspace.v.15/hdl/library'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+Command: link_design -top axi_rssi -part xc7z010clg225-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z010clg225-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1807.402 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 61 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2022.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1902.934 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+9 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1902.934 ; gain = 485.875
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1954.734 ; gain = 51.801
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 6da9453b
+
+Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2425.539 ; gain = 470.805
+
+Starting Logic Optimization Task
+
+Phase 1 Retarget
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 1 Retarget | Checksum: 6da9453b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.082 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Opt 31-389] Phase Retarget created 0 cells and removed 0 cells
+
+Phase 2 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 2 Constant propagation | Checksum: 6da9453b
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.091 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 0 cells
+
+Phase 3 Sweep
+Phase 3 Sweep | Checksum: 114e14ad6
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.106 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 4 BUFG optimization
+Phase 4 BUFG optimization | Checksum: 114e14ad6
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.141 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 5 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 5 Shift Register Optimization | Checksum: 114e14ad6
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.144 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 6 Post Processing Netlist
+Phase 6 Post Processing Netlist | Checksum: 114e14ad6
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.148 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               0  |               0  |                                              0  |
+|  Constant propagation         |               0  |               0  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2774.461 ; gain = 0.000
+Ending Logic Optimization Task | Checksum: 194d02348
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.181 . Memory (MB): peak = 2774.461 ; gain = 0.000
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+Ending Power Optimization Task | Checksum: 194d02348
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2774.461 ; gain = 0.000
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 194d02348
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2774.461 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2774.461 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 194d02348
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+26 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2774.461 ; gain = 871.527
+INFO: [Common 17-1381] The checkpoint 'e:/plutocode/workspace.v.15/hdl/projects/pluto/pluto.tmp/ip_rss.runs/impl_1/axi_rssi_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file axi_rssi_drc_opted.rpt -pb axi_rssi_drc_opted.pb -rpx axi_rssi_drc_opted.rpx
+Command: report_drc -file axi_rssi_drc_opted.rpt -pb axi_rssi_drc_opted.pb -rpx axi_rssi_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 2-168] The results of DRC are in file e:/plutocode/workspace.v.15/hdl/projects/pluto/pluto.tmp/ip_rss.runs/impl_1/axi_rssi_drc_opted.rpt.
+report_drc completed successfully
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z010'
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+INFO: [Place 30-611] Multithreading enabled for place_design using a maximum of 2 CPUs
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2774.461 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: dd95c731
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2774.461 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2774.461 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+ERROR: [Place 30-58] IO placement is infeasible. Number of unplaced IO Ports (96) is greater than number of available sites (54).
+The following are banks with available pins: 
+ IO Group: 1 with : SioStd: LVCMOS18   VCCO = 1.8 Termination: 0  TermDir:  In   RangeId: 2  has only 54 sites available on device, but needs 96 sites.
+	Term: s_axi_wdata[0]
+	Term: s_axi_wdata[1]
+	Term: s_axi_wdata[2]
+	Term: s_axi_wdata[3]
+	Term: s_axi_wdata[4]
+	Term: s_axi_wdata[5]
+	Term: s_axi_wdata[6]
+	Term: s_axi_wdata[7]
+	Term: s_axi_wdata[8]
+	Term: s_axi_wdata[9]
+	Term: s_axi_wdata[10]
+	Term: s_axi_wdata[11]
+	Term: s_axi_wdata[12]
+	Term: s_axi_wdata[13]
+	Term: s_axi_wdata[14]
+	Term: s_axi_wdata[15]
+	Term: s_axi_wdata[16]
+	Term: s_axi_wdata[17]
+	Term: s_axi_wdata[18]
+	Term: s_axi_wdata[19]
+	Term: s_axi_wdata[20]
+	Term: s_axi_wdata[21]
+	Term: s_axi_wdata[22]
+	Term: s_axi_wdata[23]
+	Term: s_axi_wdata[24]
+	Term: s_axi_wdata[25]
+	Term: s_axi_wdata[26]
+	Term: s_axi_wdata[27]
+	Term: s_axi_wdata[28]
+	Term: s_axi_wdata[29]
+	Term: s_axi_wdata[30]
+	Term: s_axi_wdata[31]
+	Term: adc_data_i[0]
+	Term: adc_data_i[1]
+	Term: adc_data_i[2]
+	Term: adc_data_i[3]
+	Term: adc_data_i[4]
+	Term: adc_data_i[5]
+	Term: adc_data_i[6]
+	Term: adc_data_i[7]
+	Term: adc_data_i[8]
+	Term: adc_data_i[9]
+	Term: adc_data_i[10]
+	Term: adc_data_i[11]
+	Term: adc_data_i[12]
+	Term: adc_data_i[13]
+	Term: adc_data_i[14]
+	Term: adc_data_i[15]
+	Term: adc_data_q[0]
+	Term: adc_data_q[1]
+	Term: adc_data_q[2]
+	Term: adc_data_q[3]
+	Term: adc_data_q[4]
+	Term: adc_data_q[5]
+	Term: adc_data_q[6]
+	Term: adc_data_q[7]
+	Term: adc_data_q[8]
+	Term: adc_data_q[9]
+	Term: adc_data_q[10]
+	Term: adc_data_q[11]
+	Term: adc_data_q[12]
+	Term: adc_data_q[13]
+	Term: adc_data_q[14]
+	Term: adc_data_q[15]
+	Term: s_axi_araddr[2]
+	Term: s_axi_araddr[3]
+	Term: s_axi_araddr[4]
+	Term: s_axi_araddr[5]
+	Term: s_axi_araddr[6]
+	Term: s_axi_araddr[7]
+	Term: s_axi_araddr[8]
+	Term: s_axi_araddr[9]
+	Term: s_axi_araddr[10]
+	Term: s_axi_araddr[11]
+	Term: s_axi_araddr[12]
+	Term: s_axi_araddr[13]
+	Term: s_axi_awaddr[2]
+	Term: s_axi_awaddr[3]
+	Term: s_axi_awaddr[4]
+	Term: s_axi_awaddr[5]
+	Term: s_axi_awaddr[6]
+	Term: s_axi_awaddr[7]
+	Term: s_axi_awaddr[8]
+	Term: s_axi_awaddr[9]
+	Term: s_axi_awaddr[10]
+	Term: s_axi_awaddr[11]
+	Term: s_axi_awaddr[12]
+	Term: s_axi_awaddr[13]
+	Term: adc_rstn
+	Term: adc_valid
+	Term: s_axi_aresetn
+	Term: s_axi_arvalid
+	Term: s_axi_awvalid
+	Term: s_axi_bready
+	Term: s_axi_rready
+	Term: s_axi_wvalid
+
+
+Resolution: Consider using Xilinx part with greater number of IO pins
+ERROR: [Place 30-58] IO placement is infeasible. Number of unplaced IO Ports (137) is greater than number of available sites (54).
+The following are banks with available pins: 
+ IO Group: 1 with : SioStd: LVCMOS18   VCCO = 1.8 Termination: 0  TermDir:  In   RangeId: 2  has only 54 sites available on device, but needs 96 sites.
+	Term: s_axi_wdata[0]
+	Term: s_axi_wdata[1]
+	Term: s_axi_wdata[2]
+	Term: s_axi_wdata[3]
+	Term: s_axi_wdata[4]
+	Term: s_axi_wdata[5]
+	Term: s_axi_wdata[6]
+	Term: s_axi_wdata[7]
+	Term: s_axi_wdata[8]
+	Term: s_axi_wdata[9]
+	Term: s_axi_wdata[10]
+	Term: s_axi_wdata[11]
+	Term: s_axi_wdata[12]
+	Term: s_axi_wdata[13]
+	Term: s_axi_wdata[14]
+	Term: s_axi_wdata[15]
+	Term: s_axi_wdata[16]
+	Term: s_axi_wdata[17]
+	Term: s_axi_wdata[18]
+	Term: s_axi_wdata[19]
+	Term: s_axi_wdata[20]
+	Term: s_axi_wdata[21]
+	Term: s_axi_wdata[22]
+	Term: s_axi_wdata[23]
+	Term: s_axi_wdata[24]
+	Term: s_axi_wdata[25]
+	Term: s_axi_wdata[26]
+	Term: s_axi_wdata[27]
+	Term: s_axi_wdata[28]
+	Term: s_axi_wdata[29]
+	Term: s_axi_wdata[30]
+	Term: s_axi_wdata[31]
+	Term: adc_data_i[0]
+	Term: adc_data_i[1]
+	Term: adc_data_i[2]
+	Term: adc_data_i[3]
+	Term: adc_data_i[4]
+	Term: adc_data_i[5]
+	Term: adc_data_i[6]
+	Term: adc_data_i[7]
+	Term: adc_data_i[8]
+	Term: adc_data_i[9]
+	Term: adc_data_i[10]
+	Term: adc_data_i[11]
+	Term: adc_data_i[12]
+	Term: adc_data_i[13]
+	Term: adc_data_i[14]
+	Term: adc_data_i[15]
+	Term: adc_data_q[0]
+	Term: adc_data_q[1]
+	Term: adc_data_q[2]
+	Term: adc_data_q[3]
+	Term: adc_data_q[4]
+	Term: adc_data_q[5]
+	Term: adc_data_q[6]
+	Term: adc_data_q[7]
+	Term: adc_data_q[8]
+	Term: adc_data_q[9]
+	Term: adc_data_q[10]
+	Term: adc_data_q[11]
+	Term: adc_data_q[12]
+	Term: adc_data_q[13]
+	Term: adc_data_q[14]
+	Term: adc_data_q[15]
+	Term: s_axi_araddr[2]
+	Term: s_axi_araddr[3]
+	Term: s_axi_araddr[4]
+	Term: s_axi_araddr[5]
+	Term: s_axi_araddr[6]
+	Term: s_axi_araddr[7]
+	Term: s_axi_araddr[8]
+	Term: s_axi_araddr[9]
+	Term: s_axi_araddr[10]
+	Term: s_axi_araddr[11]
+	Term: s_axi_araddr[12]
+	Term: s_axi_araddr[13]
+	Term: s_axi_awaddr[2]
+	Term: s_axi_awaddr[3]
+	Term: s_axi_awaddr[4]
+	Term: s_axi_awaddr[5]
+	Term: s_axi_awaddr[6]
+	Term: s_axi_awaddr[7]
+	Term: s_axi_awaddr[8]
+	Term: s_axi_awaddr[9]
+	Term: s_axi_awaddr[10]
+	Term: s_axi_awaddr[11]
+	Term: s_axi_awaddr[12]
+	Term: s_axi_awaddr[13]
+	Term: adc_rstn
+	Term: adc_valid
+	Term: s_axi_aresetn
+	Term: s_axi_arvalid
+	Term: s_axi_awvalid
+	Term: s_axi_bready
+	Term: s_axi_rready
+	Term: s_axi_wvalid
+
+
+Resolution: Consider using Xilinx part with greater number of IO pins
+ERROR: [Place 30-374] IO placer failed to find a solution
+Below is the partial placement that can be analyzed to see if any constraint modifications will make the IO placement problem easier to solve.
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                                     IO Placement : Bank Stats                                                                           |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+| Id | Pins  | Terms |                               Standards                                |                IDelayCtrls               |  VREF  |  VCCO  |   VR   | DCI |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+|  0 |     0 |     0 |                                                                        |                                          |        |        |        |     |
+| 34 |    46 |     0 |                                                                        |                                          |        |        |        |     |
+| 35 |     8 |     0 |                                                                        |                                          |        |        |        |     |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+|    |    54 |     0 |                                                                        |                                          |        |        |        |     |
++----+-------+-------+------------------------------------------------------------------------+------------------------------------------+--------+--------+--------+-----+
+
+IO Placement:
++--------+----------------------+-----------------+----------------------+----------------------+----------------------+
+| BankId |             Terminal | Standard        | Site                 | Pin                  | Attributes           |
++--------+----------------------+-----------------+----------------------+----------------------+----------------------+
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 91fbfb43
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.325 . Memory (MB): peak = 2774.461 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 91fbfb43
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.326 . Memory (MB): peak = 2774.461 ; gain = 0.000
+ERROR: [Place 30-99] Placer failed with error: 'IO Clock Placer failed'
+Please review all ERROR, CRITICAL WARNING, and WARNING messages during placement to understand the cause for failure.
+Ending Placer Task | Checksum: 91fbfb43
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.327 . Memory (MB): peak = 2774.461 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+41 Infos, 0 Warnings, 0 Critical Warnings and 5 Errors encountered.
+place_design failed
+ERROR: [Common 17-69] Command failed: Placer could not place all instances
+INFO: [Common 17-206] Exiting Vivado at Thu Mar 19 06:00:51 2026...

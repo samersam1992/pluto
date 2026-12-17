@@ -1,0 +1,263 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/library/util_cdc/sync_bits.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_bits
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/library/common/util_pulse_gen.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_pulse_gen
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/library/common/ad_bus_mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_bus_mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_sys_ps7_0/sim/system_sys_ps7_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_sys_ps7_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_sys_concat_intc_0/sim/system_sys_concat_intc_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_sys_concat_intc_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_GND_1_0/sim/system_GND_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_GND_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_xbar_0/sim/system_xbar_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_xbar_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_addsub.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_addsub
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/xilinx/common/ad_data_clk.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_data_clk
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/xilinx/common/ad_data_in.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_data_in
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/xilinx/common/ad_data_out.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_data_out
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_datafmt.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_datafmt
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/xilinx/common/ad_dcfilter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dcfilter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_dds.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dds
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_dds_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dds_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_dds_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dds_2
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_dds_cordic_pipe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dds_cordic_pipe
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_dds_sine.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dds_sine
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_dds_sine_cordic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_dds_sine_cordic
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_iqcor.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_iqcor
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/xilinx/common/ad_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_mul
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_pnmon.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_pnmon
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_pps_receiver.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_pps_receiver
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_rst.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_rst
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_tdd_control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_tdd_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/xilinx/axi_ad9361_cmos_if.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_cmos_if
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/xilinx/axi_ad9361_lvds_if.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_lvds_if
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_rx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_rx_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_rx_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_rx_pnmon.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_rx_pnmon
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_tdd.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_tdd
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_tdd_if.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_tdd_if
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361_tx_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361_tx_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_adc_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_adc_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_adc_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_adc_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_axi
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_clock_mon.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_clock_mon
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_dac_channel.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_dac_channel
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_dac_common.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_dac_common
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_delay_cntrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_delay_cntrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_tdd_cntrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_tdd_cntrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_xfer_cntrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_xfer_cntrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/up_xfer_status.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module up_xfer_status
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/519b/axi_ad9361.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_ad9361
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_ad9361_0/sim/system_axi_ad9361_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_axi_ad9361_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/5013/sync_bits.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_bits
+WARNING: [VRFC 10-3609] overwriting previous definition of module 'sync_bits' [/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/5013/sync_bits.v:46]
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/5013/sync_data.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_data
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/5013/sync_event.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_event
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/5013/sync_gray.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_gray
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/8e37/util_axis_fifo_address_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_axis_fifo_address_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/8e37/util_axis_fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_axis_fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_ad9361_dac_dma_0/sim/system_axi_ad9361_dac_dma_0_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/common/ad_mem_asym.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_mem_asym
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/address_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module address_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_burst_memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_burst_memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_regmap.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_regmap
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_regmap_request.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_regmap_request
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_reset_manager.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_reset_manager
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_resize_dest.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_resize_dest
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_resize_src.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_resize_src
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_response_manager.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_response_manager
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac_transfer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac_transfer
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_register_slice.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_register_slice
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/data_mover.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module data_mover
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/dest_axi_mm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dest_axi_mm
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/dest_axi_stream.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dest_axi_stream
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/dest_fifo_inf.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dest_fifo_inf
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/dmac_2d_transfer.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dmac_2d_transfer
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/request_arb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module request_arb
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/request_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module request_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/response_generator.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module response_generator
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/response_handler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module response_handler
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/splitter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module splitter
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/src_axi_mm.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module src_axi_mm
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/src_axi_stream.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module src_axi_stream
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/src_fifo_inf.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module src_fifo_inf
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/a40c/axi_dmac.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_dmac
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_ad9361_dac_dma_0/sim/system_axi_ad9361_dac_dma_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_axi_ad9361_dac_dma_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_cdc_sync_active_0/sim/system_cdc_sync_active_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_cdc_sync_active_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_rate_gen_0/sim/system_rate_gen_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_rate_gen_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_logic_and_0_0/sim/system_logic_and_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_logic_and_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_out_mux_0_0/sim/system_out_mux_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_out_mux_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_logic_and_1_0/sim/system_logic_and_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_logic_and_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_out_mux_1_0/sim/system_out_mux_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_out_mux_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_VCC_1_0/sim/system_VCC_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_VCC_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_GND_32_0/sim/system_GND_32_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_GND_32_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_interp_slice_0/sim/system_interp_slice_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_interp_slice_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/common/ad_perfect_shuffle.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_perfect_shuffle
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/util_pack_common/pack_ctrl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pack_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/util_pack_common/pack_interconnect.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pack_interconnect
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/util_pack_common/pack_network.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pack_network
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/util_pack_common/pack_shell.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pack_shell
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/85da/util_upack2_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_upack2_impl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/85da/util_upack2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_upack2
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_tx_upack_0/sim/system_tx_upack_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_tx_upack_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_ad9361_adc_dma_0/sim/system_axi_ad9361_adc_dma_0_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_ad9361_adc_dma_0/sim/system_axi_ad9361_adc_dma_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_axi_ad9361_adc_dma_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_cdc_sync_active_1/sim/system_cdc_sync_active_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_cdc_sync_active_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_out_mux_0_1/sim/system_out_mux_0_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_out_mux_0_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_out_mux_1_1/sim/system_out_mux_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_out_mux_1_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_decim_slice_0/sim/system_decim_slice_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_decim_slice_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c20/util_cpack2_impl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_cpack2_impl
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c20/util_cpack2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module util_cpack2
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_cpack_0/sim/system_cpack_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_cpack_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_logic_or_0/sim/system_logic_or_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_logic_or_0
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c1a/axi_tdd_pkg.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c1a/axi_tdd_channel.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_tdd_channel
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c1a/axi_tdd_counter.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_tdd_counter
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c1a/axi_tdd_regmap.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_tdd_regmap
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c1a/axi_tdd_sync_gen.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_tdd_sync_gen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ipshared/3c1a/axi_tdd.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_tdd
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_tdd_core_0/sim/system_tdd_core_0.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_tdd_core_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_tdd_ch_slice_0_0/sim/system_tdd_ch_slice_0_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_tdd_ch_slice_0_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_tdd_ch_slice_1_0/sim/system_tdd_ch_slice_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_tdd_ch_slice_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_tdd_ch_slice_2_0/sim/system_tdd_ch_slice_2_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_tdd_ch_slice_2_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_logic_inv_0/sim/system_logic_inv_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_logic_inv_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_logic_or_1_0/sim/system_logic_or_1_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_logic_or_1_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/sim/system.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module axi_tdd_0_imp_PE8F36
+INFO: [VRFC 10-311] analyzing module m00_couplers_imp_I5GH1N
+INFO: [VRFC 10-311] analyzing module m01_couplers_imp_1UBGIXM
+INFO: [VRFC 10-311] analyzing module m02_couplers_imp_1J5P44O
+INFO: [VRFC 10-311] analyzing module m03_couplers_imp_T17W6X
+INFO: [VRFC 10-311] analyzing module m04_couplers_imp_15FU5SC
+INFO: [VRFC 10-311] analyzing module m05_couplers_imp_GFBASD
+INFO: [VRFC 10-311] analyzing module m06_couplers_imp_59JXRJ
+INFO: [VRFC 10-311] analyzing module m07_couplers_imp_1GBLMBI
+INFO: [VRFC 10-311] analyzing module rx_fir_decimator_imp_1GA06XC
+INFO: [VRFC 10-311] analyzing module s00_couplers_imp_WZLZH6
+INFO: [VRFC 10-311] analyzing module system
+INFO: [VRFC 10-311] analyzing module system_axi_cpu_interconnect_0
+INFO: [VRFC 10-311] analyzing module tx_fir_interpolator_imp_1308SRJ
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_auto_pc_0/sim/system_auto_pc_0.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_auto_pc_0
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/library/common/ad_iobuf.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ad_iobuf
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.srcs/sources_1/new/led.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module led
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.srcs/sources_1/imports/hdl/system_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_wrapper
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/system_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module system_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/user/plutosdr/hdl/projects/pluto/pluto.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

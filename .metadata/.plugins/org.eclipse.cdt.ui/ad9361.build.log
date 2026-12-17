@@ -1,0 +1,165 @@
+05:52:09 **** Build of configuration Debug for project ad9361 ****
+make all 
+make --no-print-directory pre-build
+a9-linaro-pre-build-step
+' '
+make --no-print-directory main-build
+'Building file: ../src/ad9361.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ad9361.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/ad9361.d" -MT"src/ad9361.o" -o "src/ad9361.o" "../src/ad9361.c"
+In file included from ../src/platform.h:46,
+                 from ../src/ad9361.c:49:
+../src/ad9361.c: In function 'ad9361_load_gt':
+../src/ad9361.c:1413:33: warning: format '%d' expects argument of type 'int', but argument 4 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+ 1413 |         dev_dbg(&phy->spi->dev, "%s: frequency %"PRIu64" (band %d)",
+      |                                 ^~~~~~~~~~~~~~~~~
+ 1414 |                 __func__, freq, band);
+      |                                 ~~~~
+      |                                 |
+      |                                 uint32_t {aka long unsigned int}
+../src/util.h:77:58: note: in definition of macro 'dev_dbg'
+   77 | #define dev_dbg(dev, format, ...)       ({ if (0) printf(format, ## __VA_ARGS__); })
+      |                                                          ^~~~~~
+../src/ad9361.c: In function 'set_split_table_gain':
+../src/ad9361.c:2115:30: warning: format '%d' expects argument of type 'int', but argument 2 has type 'int32_t' {aka 'long int'} [-Wformat=]
+ 2115 |                 dev_err(dev, "Invalid gain %d, supported range [%d - %d]\n",
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2116 |                         rx_gain->gain_db, phy->gt_info[ad9361_gt(phy)].
+      |                         ~~~~~~~~~~~~~~~~
+      |                                |
+      |                                int32_t {aka long int}
+../src/util.h:72:58: note: in definition of macro 'dev_err'
+   72 | #define dev_err(dev, format, ...)               ({printf(format, ## __VA_ARGS__);printf("\n"); })
+      |                                                          ^~~~~~
+../src/ad9361.c:2115:45: note: format string is defined here
+ 2115 |                 dev_err(dev, "Invalid gain %d, supported range [%d - %d]\n",
+      |                                            ~^
+      |                                             |
+      |                                             int
+      |                                            %ld
+In file included from ../src/platform.h:46,
+                 from ../src/ad9361.c:49:
+../src/ad9361.c: In function 'set_full_table_gain':
+../src/ad9361.c:2159:30: warning: format '%d' expects argument of type 'int', but argument 2 has type 'int32_t' {aka 'long int'} [-Wformat=]
+ 2159 |                 dev_err(dev, "Invalid gain %d, supported range [%d - %d]\n",
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ 2160 |                         rx_gain->gain_db, phy->gt_info[ad9361_gt(phy)].
+      |                         ~~~~~~~~~~~~~~~~
+      |                                |
+      |                                int32_t {aka long int}
+../src/util.h:72:58: note: in definition of macro 'dev_err'
+   72 | #define dev_err(dev, format, ...)               ({printf(format, ## __VA_ARGS__);printf("\n"); })
+      |                                                          ^~~~~~
+../src/ad9361.c:2159:45: note: format string is defined here
+ 2159 |                 dev_err(dev, "Invalid gain %d, supported range [%d - %d]\n",
+      |                                            ~^
+      |                                             |
+      |                                             int
+      |                                            %ld
+'Finished building: ../src/ad9361.c'
+' '
+'Building file: ../src/ad9361_api.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ad9361_api.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/ad9361_api.d" -MT"src/ad9361_api.o" -o "src/ad9361_api.o" "../src/ad9361_api.c"
+../src/ad9361_api.c: In function 'ad9361_init':
+../src/ad9361_api.c:83:17: warning: variable 'rev' set but not used [-Wunused-but-set-variable]
+   83 |         int32_t rev = 0;
+      |                 ^~~
+'Finished building: ../src/ad9361_api.c'
+' '
+'Building file: ../src/ad9361_conv.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ad9361_conv.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/ad9361_conv.d" -MT"src/ad9361_conv.o" -o "src/ad9361_conv.o" "../src/ad9361_conv.c"
+In file included from ../src/platform.h:46,
+                 from ../src/ad9361_conv.c:46:
+../src/ad9361_conv.c: In function 'ad9361_dig_tune':
+../src/ad9361_conv.c:514:33: warning: format '%u' expects argument of type 'unsigned int', but argument 3 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+  514 |         dev_dbg(&phy->spi->dev, "%s: freq %u flags 0x%X\n", __func__,
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+  515 |                 max_freq, flags);
+      |                 ~~~~~~~~         
+      |                 |
+      |                 uint32_t {aka long unsigned int}
+../src/util.h:77:58: note: in definition of macro 'dev_dbg'
+   77 | #define dev_dbg(dev, format, ...)       ({ if (0) printf(format, ## __VA_ARGS__); })
+      |                                                          ^~~~~~
+../src/ad9361_conv.c:514:44: note: format string is defined here
+  514 |         dev_dbg(&phy->spi->dev, "%s: freq %u flags 0x%X\n", __func__,
+      |                                           ~^
+      |                                            |
+      |                                            unsigned int
+      |                                           %lu
+'Finished building: ../src/ad9361_conv.c'
+' '
+'Building file: ../src/ad9361_init.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/ad9361_init.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/ad9361_init.d" -MT"src/ad9361_init.o" -o "src/ad9361_init.o" "../src/ad9361_init.c"
+'Finished building: ../src/ad9361_init.c'
+' '
+'Building file: ../src/adc_core.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/adc_core.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/adc_core.d" -MT"src/adc_core.o" -o "src/adc_core.o" "../src/adc_core.c"
+'Finished building: ../src/adc_core.c'
+' '
+'Building file: ../src/command.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/command.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/command.d" -MT"src/command.o" -o "src/command.o" "../src/command.c"
+'Finished building: ../src/command.c'
+' '
+'Building file: ../src/console.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/console.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/console.d" -MT"src/console.o" -o "src/console.o" "../src/console.c"
+../src/console.c: In function 'int_to_str':
+../src/console.c:159:9: warning: value computed is not used [-Wunused-value]
+  159 |         *buffer_ptr++;
+      |         ^~~~~~~~~~~~~
+'Finished building: ../src/console.c'
+' '
+'Building file: ../src/dac_core.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/dac_core.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/dac_core.d" -MT"src/dac_core.o" -o "src/dac_core.o" "../src/dac_core.c"
+'Finished building: ../src/dac_core.c'
+' '
+'Building file: ../src/platform.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/platform.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/platform.d" -MT"src/platform.o" -o "src/platform.o" "../src/platform.c"
+'Finished building: ../src/platform.c'
+' '
+'Building file: ../src/rssi_core.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/rssi_core.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/rssi_core.d" -MT"src/rssi_core.o" -o "src/rssi_core.o" "../src/rssi_core.c"
+'Finished building: ../src/rssi_core.c'
+' '
+'Building file: ../src/spi_core.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/spi_core.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/spi_core.d" -MT"src/spi_core.o" -o "src/spi_core.o" "../src/spi_core.c"
+'Finished building: ../src/spi_core.c'
+' '
+'Building file: ../src/uart_core.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/uart_core.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/uart_core.d" -MT"src/uart_core.o" -o "src/uart_core.o" "../src/uart_core.c"
+../src/uart_core.c: In function 'UART_FlushRx':
+../src/uart_core.c:94:8: warning: variable 'dummy' set but not used [-Wunused-but-set-variable]
+   94 |     u8 dummy;
+      |        ^~~~~
+'Finished building: ../src/uart_core.c'
+' '
+'Building file: ../src/util.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/util.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -IE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bspinclude/include -MMD -MP -MF"src/util.d" -MT"src/util.o" -o "src/util.o" "../src/util.c"
+'Finished building: ../src/util.c'
+' '
+'Building target: ad9361.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -LE:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/standalone_domain/bsplib/lib -o "ad9361.elf"  ./src/ad9361.o ./src/ad9361_api.o ./src/ad9361_conv.o ./src/ad9361_init.o ./src/adc_core.o ./src/command.o ./src/console.o ./src/dac_core.o ./src/platform.o ./src/rssi_core.o ./src/spi_core.o ./src/uart_core.o ./src/util.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: ad9361.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size ad9361.elf  |tee "ad9361.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 260559	   6640	  24352	 291551	  472df	ad9361.elf
+'Finished building: ad9361.elf.size'
+' '
+
+05:52:13 Build Finished (took 4s.562ms)
+

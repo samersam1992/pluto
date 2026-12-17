@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Mar 20 05:06:19 2026
+# Process ID: 15300
+# Current directory: E:/plutocode/workspace.v.15/hdl/library/axi_rssi
+# Command line: vivado.exe -mode batch -source axi_rssi_ip.tcl
+# Log file: E:/plutocode/workspace.v.15/hdl/library/axi_rssi/vivado.log
+# Journal file: E:/plutocode/workspace.v.15/hdl/library/axi_rssi\vivado.jou
+# Running On: 11-425-1, OS: Windows, CPU Frequency: 2904 MHz, CPU Physical cores: 6, Host memory: 17121 MB
+#-----------------------------------------------------------
+source axi_rssi_ip.tcl

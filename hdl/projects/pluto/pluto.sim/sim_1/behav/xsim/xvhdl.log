@@ -1,0 +1,14 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_sys_rstgen_0/sim/system_sys_rstgen_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_sys_rstgen_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_spi_0/sim/system_axi_spi_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_axi_spi_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_axi_iic_main_0/sim/system_axi_iic_main_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_axi_iic_main_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_fir_interpolation_0_0/sim/system_fir_interpolation_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_fir_interpolation_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_fir_interpolation_1_0/sim/system_fir_interpolation_1_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_fir_interpolation_1_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_fir_decimation_0_0/sim/system_fir_decimation_0_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_fir_decimation_0_0'
+INFO: [VRFC 10-163] Analyzing VHDL file "/home/user/plutosdr/hdl/projects/pluto/pluto.ip_user_files/bd/system/ip/system_fir_decimation_1_0/sim/system_fir_decimation_1_0.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'system_fir_decimation_1_0'

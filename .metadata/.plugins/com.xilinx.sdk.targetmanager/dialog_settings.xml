@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="devices_info_Local" value="{&quot;cables&quot;:[{&quot;name&quot;:&quot;Digilent JTAG-HS3 210299BBD531&quot;,&quot;indexContextMap&quot;:{&quot;2&quot;:&quot;jsn-JTAG-HS3-210299BBD531-4ba00477-0&quot;,&quot;3&quot;:&quot;jsn-JTAG-HS3-210299BBD531-13722093-0&quot;}}]}"/>
+	<item key="ad9361_system-bitFile" value="${project_loc:ad9361}/_ide/bitstream/system_top.bit"/>
+	<item key="ad9361_system-bmmFile" value=""/>
+	<item key="ad9361_system-target" value="Local"/>
+	<item key="ad9361_system-device" value="Auto Detect"/>
+	<item key="ad9361_system-partial_bit" value="false"/>
+	<item key="ad9361_system-skip_rev_check" value="false"/>
+	<item key="programfpga.sdxproject" value="ad9361_system"/>
+</section>

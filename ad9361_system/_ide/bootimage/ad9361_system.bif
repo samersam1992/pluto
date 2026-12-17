@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]E:/plutocode/workspace.v.last/pluto/export/pluto/sw/pluto/boot/fsbl.elf
+	E:/plutocode/workspace.v.last/ad9361/_ide/bitstream/system_top.bit
+	E:/plutocode/workspace.v.last/ad9361/Debug/ad9361.elf
+}

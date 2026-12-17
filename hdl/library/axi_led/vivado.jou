@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 04:59:54 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Jul 12 04:31:47 2024
+# Process ID: 844692
+# Current directory: /home/user/plutosdr/hdl/library/axi_led
+# Command line: vivado -mode batch -source axi_led_control_ip.tcl
+# Log file: /home/user/plutosdr/hdl/library/axi_led/vivado.log
+# Journal file: /home/user/plutosdr/hdl/library/axi_led/vivado.jou
+# Running On: user-B365-HD3, OS: Linux, CPU Frequency: 3908.080 MHz, CPU Physical cores: 6, Host memory: 16715 MB
+#-----------------------------------------------------------
+source axi_led_control_ip.tcl

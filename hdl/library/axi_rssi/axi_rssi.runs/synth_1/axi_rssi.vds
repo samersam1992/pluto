@@ -1,0 +1,384 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Tue May 12 04:39:56 2026
+# Process ID: 100168
+# Current directory: E:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.runs/synth_1
+# Command line: vivado.exe -log axi_rssi.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source axi_rssi.tcl
+# Log file: E:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.runs/synth_1/axi_rssi.vds
+# Journal file: E:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.runs/synth_1\vivado.jou
+# Running On: 11-425-018993, OS: Windows, CPU Frequency: 2904 MHz, CPU Physical cores: 6, Host memory: 17121 MB
+#-----------------------------------------------------------
+source axi_rssi.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:10 . Memory (MB): peak = 1391.340 ; gain = 118.430
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'e:/plutocode/workspace.v.30/hdl/library'.
+INFO: [IP_Flow 19-3656] If you move the project, the path for repository 'e:/plutocode/workspace.v.30/hdl/library' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'e:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.runs/synth_1'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental E:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.srcs/utils_1/imports/synth_1/axi_rssi.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from E:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.srcs/utils_1/imports/synth_1/axi_rssi.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top axi_rssi -part xc7z010clg225-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 59372
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1841.488 ; gain = 409.301
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'axi_rssi' [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/axi_rssi.v:500]
+INFO: [Synth 8-6157] synthesizing module 'up_axi' [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_axi.v:38]
+	Parameter AXI_ADDRESS_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'up_axi' (0#1) [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_axi.v:38]
+INFO: [Synth 8-6157] synthesizing module 'up_xfer_cntrl' [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_xfer_cntrl.v:38]
+	Parameter DATA_WIDTH bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'up_xfer_cntrl' (0#1) [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_xfer_cntrl.v:38]
+INFO: [Synth 8-6157] synthesizing module 'up_xfer_data' [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_xfer_data.v:38]
+	Parameter DATA_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'up_xfer_data' (0#1) [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_xfer_data.v:38]
+INFO: [Synth 8-6157] synthesizing module 'up_xfer_data__parameterized0' [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_xfer_data.v:38]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'up_xfer_data__parameterized0' (0#1) [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/up_xfer_data.v:38]
+INFO: [Synth 8-6155] done synthesizing module 'axi_rssi' (0#1) [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/axi_rssi.v:500]
+WARNING: [Synth 8-6014] Unused sequential element adc_val_d2_reg was removed.  [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/axi_rssi.v:767]
+WARNING: [Synth 8-6014] Unused sequential element power_valid_ch2_reg was removed.  [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/axi_rssi.v:769]
+WARNING: [Synth 8-3848] Net rssi_window_full_ch2 in module/entity axi_rssi does not have driver. [E:/plutocode/workspace.v.30/hdl/library/axi_rssi/src/axi_rssi.v:727]
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[31] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[30] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[29] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[28] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[27] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[26] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[25] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[24] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[23] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[22] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[21] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[20] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[19] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[18] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[17] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[16] driven by constant 0
+WARNING: [Synth 8-7129] Port up_axi_awaddr[1] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_awaddr[0] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[3] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[2] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[1] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[0] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_araddr[1] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_araddr[0] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi_rssi is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1937.547 ; gain = 505.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1937.547 ; gain = 505.359
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg225-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1937.547 ; gain = 505.359
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z010clg225-1
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1937.547 ; gain = 505.359
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   4 Input   64 Bit       Adders := 2     
+	   2 Input   64 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 5     
+	   2 Input    6 Bit       Adders := 5     
+	   2 Input    5 Bit       Adders := 2     
++---XORs : 
+	   2 Input      1 Bit         XORs := 10    
++---Registers : 
+	               64 Bit    Registers := 2     
+	               32 Bit    Registers := 13    
+	               16 Bit    Registers := 4     
+	               14 Bit    Registers := 2     
+	               11 Bit    Registers := 1     
+	                6 Bit    Registers := 7     
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 63    
++---RAMs : 
+	              64K Bit	(2048 X 32 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 6     
+	   2 Input    5 Bit        Muxes := 4     
+	   2 Input    1 Bit        Muxes := 33    
+	   3 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP power_sample_ch11, operation Mode is: A2*B2.
+DSP Report: register adc_i_d_reg is absorbed into DSP power_sample_ch11.
+DSP Report: register adc_i_d_reg is absorbed into DSP power_sample_ch11.
+DSP Report: operator power_sample_ch11 is absorbed into DSP power_sample_ch11.
+DSP Report: Generating DSP power_sample_ch1_reg, operation Mode is: (PCIN+A2*B2)'.
+DSP Report: register adc_q_d_reg is absorbed into DSP power_sample_ch1_reg.
+DSP Report: register adc_q_d_reg is absorbed into DSP power_sample_ch1_reg.
+DSP Report: register power_sample_ch1_reg is absorbed into DSP power_sample_ch1_reg.
+DSP Report: operator power_sample_ch10 is absorbed into DSP power_sample_ch1_reg.
+DSP Report: operator power_sample_ch11 is absorbed into DSP power_sample_ch1_reg.
+DSP Report: Generating DSP power_sample_ch21, operation Mode is: A2*B2.
+DSP Report: register adc_i_d2_reg is absorbed into DSP power_sample_ch21.
+DSP Report: register adc_i_d2_reg is absorbed into DSP power_sample_ch21.
+DSP Report: operator power_sample_ch21 is absorbed into DSP power_sample_ch21.
+DSP Report: Generating DSP power_sample_ch2_reg, operation Mode is: (PCIN+A2*B2)'.
+DSP Report: register adc_q_d2_reg is absorbed into DSP power_sample_ch2_reg.
+DSP Report: register adc_q_d2_reg is absorbed into DSP power_sample_ch2_reg.
+DSP Report: register power_sample_ch2_reg is absorbed into DSP power_sample_ch2_reg.
+DSP Report: operator power_sample_ch20 is absorbed into DSP power_sample_ch2_reg.
+DSP Report: operator power_sample_ch21 is absorbed into DSP power_sample_ch2_reg.
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[31] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[30] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[29] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[28] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[27] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[26] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[25] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[24] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[23] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[22] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[21] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[20] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[19] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[18] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[17] driven by constant 0
+WARNING: [Synth 8-3917] design axi_rssi has port rssi_debug_count[16] driven by constant 0
+WARNING: [Synth 8-7129] Port up_axi_awaddr[1] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_awaddr[0] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[3] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[2] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[1] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_wstrb[0] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_araddr[1] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port up_axi_araddr[0] in module up_axi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[2] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[1] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_awprot[0] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[2] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[1] in module axi_rssi is either unconnected or has no load
+WARNING: [Synth 8-7129] Port s_axi_arprot[0] in module axi_rssi is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:35 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+----------------+-----------+----------------------+---------------+
+|Module Name | RTL Object     | Inference | Size (Depth x Width) | Primitives    | 
++------------+----------------+-----------+----------------------+---------------+
+|axi_rssi    | buffer_ch1_reg | Implied   | 2 K x 32             | RAM64M x 352  | 
+|axi_rssi    | buffer_ch2_reg | Implied   | 2 K x 32             | RAM64M x 352  | 
++------------+----------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|axi_rssi    | A2*B2         | 16     | 16     | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|axi_rssi    | (PCIN+A2*B2)' | 16     | 16     | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|axi_rssi    | A2*B2         | 16     | 16     | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|axi_rssi    | (PCIN+A2*B2)' | 16     | 16     | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 1    | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:24 ; elapsed = 00:00:36 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+----------------+-----------+----------------------+---------------+
+|Module Name | RTL Object     | Inference | Size (Depth x Width) | Primitives    | 
++------------+----------------+-----------+----------------------+---------------+
+|axi_rssi    | buffer_ch1_reg | Implied   | 2 K x 32             | RAM64M x 352  | 
+|axi_rssi    | buffer_ch2_reg | Implied   | 2 K x 32             | RAM64M x 352  | 
++------------+----------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:25 ; elapsed = 00:00:36 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|axi_rssi    | A'*B'         | 30     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|axi_rssi    | (PCIN+A'*B')' | 30     | 18     | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|axi_rssi    | A'*B'         | 30     | 18     | -      | -      | 0      | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|axi_rssi    | (PCIN+A'*B')' | 30     | 18     | -      | -      | 32     | 1    | 1    | -    | -    | -     | 0    | 1    | 
++------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     2|
+|2     |CARRY4  |   107|
+|3     |DSP48E1 |     4|
+|4     |LUT1    |    16|
+|5     |LUT2    |   178|
+|6     |LUT3    |   149|
+|7     |LUT4    |    54|
+|8     |LUT5    |   131|
+|9     |LUT6    |  1004|
+|10    |MUXF7   |   260|
+|11    |MUXF8   |   128|
+|12    |RAM64M  |   704|
+|13    |FDCE    |    99|
+|14    |FDRE    |   679|
+|15    |FDSE    |     5|
+|16    |IBUF    |   114|
+|17    |OBUF    |    74|
++------+--------+------+
+
+Report Instance Areas: 
++------+-------------------------+-------------------------------+------+
+|      |Instance                 |Module                         |Cells |
++------+-------------------------+-------------------------------+------+
+|1     |top                      |                               |  3708|
+|2     |  i_ctrl_sync            |up_xfer_cntrl                  |  1655|
+|3     |  i_result_sync_ch1      |up_xfer_data__parameterized0   |    88|
+|4     |  i_result_sync_ch2      |up_xfer_data__parameterized0_0 |    75|
+|5     |  i_up_axi               |up_axi                         |   240|
+|6     |  i_window_full_sync_ch1 |up_xfer_data                   |    13|
++------+-------------------------+-------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 64 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+Synthesis Optimization Complete : Time (s): cpu = 00:00:30 ; elapsed = 00:00:42 . Memory (MB): peak = 2195.570 ; gain = 763.383
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.088 . Memory (MB): peak = 2195.570 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1203 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 2267.562 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 704 instances were transformed.
+  RAM64M => RAM64M (RAMD64E(x4)): 704 instances
+
+Synth Design complete, checksum: 78ab776d
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 64 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:34 ; elapsed = 00:00:47 . Memory (MB): peak = 2267.562 ; gain = 844.387
+INFO: [Common 17-1381] The checkpoint 'E:/plutocode/workspace.v.30/hdl/library/axi_rssi/axi_rssi.runs/synth_1/axi_rssi.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file axi_rssi_utilization_synth.rpt -pb axi_rssi_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue May 12 04:41:11 2026...

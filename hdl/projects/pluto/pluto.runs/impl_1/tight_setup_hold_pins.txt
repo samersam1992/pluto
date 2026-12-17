@@ -1,0 +1,14 @@
++====================+===================+==========================================================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                                                                      |
++====================+===================+==========================================================================================+
+| rx_clk             | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_window_full_sync/up_data_status_int_reg[0]/D |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_window_full_sync/d_xfer_state_m1_reg/D       |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_data_cntrl_int_reg[2]/D          |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_data_cntrl_int_reg[1]/D          |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_data_cntrl_int_reg[5]/D          |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_data_cntrl_int_reg[0]/D          |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_data_cntrl_int_reg[4]/D          |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_result_sync/d_xfer_state_m1_reg/D            |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_data_cntrl_int_reg[3]/D          |
+| clk_fpga_0         | clk_fpga_0        | i_system_wrapper/system_i/axi_rssi_0/inst/i_ctrl_sync/d_xfer_toggle_m1_reg/D             |
++--------------------+-------------------+------------------------------------------------------------------------------------------+

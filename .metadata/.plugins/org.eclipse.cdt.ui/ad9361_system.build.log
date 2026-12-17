@@ -1,0 +1,19 @@
+05:52:14 **** Build of configuration Debug for project ad9361_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 51222 E:/plutocode/workspace.v.last/pluto/export/pluto/pluto.xpfm standalone_domain E:/plutocode/workspace.v.last/ad9361_system/Debug/system.bif
+sdcard_gen --xpfm E:/plutocode/workspace.v.last/pluto/export/pluto/pluto.xpfm --sys_config pluto --bif E:/plutocode/workspace.v.last/ad9361_system/Debug/system.bif --bitstream E:/plutocode/workspace.v.last/ad9361/_ide/bitstream/system_top.bit --elf E:/plutocode/workspace.v.last/ad9361/Debug/ad9361.elf,ps7_cortexa9_0
+creating BOOT.BIN using E:/plutocode/workspace.v.last/ad9361/_ide/bitstream/system_top.bit
+I/O error : Bad file descriptor
+I/O error : flush error
+I/O error : Bad file descriptor
+I/O error : flush error
+I/O error : Bad file descriptor
+I/O error : flush error
+I/O error : Bad file descriptor
+I/O error : flush error
+Error intializing SD boot data : Unable to read software platform XML image metadata for platform path E:/plutocode/workspace.v.last/pluto/export/pluto, sdx:configuration pluto, sdx:image 
+make: *** [makefile:37: package] Error 1
+
+05:52:17 Build Finished (took 3s.489ms)
+
